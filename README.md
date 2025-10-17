@@ -1,4 +1,4 @@
-# 🔧 0Harmony (for SCP:SL Plugins)
+# 🔧 Harmony (for SCP:SL Plugins)
 
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Harmony Version](https://img.shields.io/badge/Harmony-2.x-blue.svg)](https://github.com/pardeike/Harmony)
